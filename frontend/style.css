@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; max-width: 800px; margin: 1rem auto; padding: 0 1rem; }
+section { margin-bottom: 1.5rem; }
+input, select, textarea, button { margin: 0.25rem 0.25rem 0.25rem 0; padding: 0.4rem; font: inherit; }
+form { display: flex; flex-direction: column; max-width: 400px; }
+#error { color: #b00020; min-height: 1.2rem; font-weight: bold; }
+ul { list-style: none; padding: 0; }
+li { border: 1px solid #ccc; border-radius: 6px; padding: 0.75rem; margin-bottom: 0.5rem; }
+.meta { color: #555; font-size: 0.9rem; }
+.badge { padding: 0.1rem 0.5rem; border-radius: 10px; font-size: 0.8rem; background: #eee; }
+.badge.restitue { background: #c8e6c9; }
